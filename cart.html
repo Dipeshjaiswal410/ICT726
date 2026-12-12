@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your cart | Doorlist</title><meta name="description" content="Doorlist: find live events in Sydney, Melbourne and Brisbane and book tickets in minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><a class="logo" href="index.html">Door<span>list</span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="events.html">Events</a><a href="contact.html">Contact</a><a href="cart.html" class="on">Cart <span class="badge" id="count">0</span></a></nav></div></header>
+<main>
+<section><div class="wrap"><h1 style="font-size:clamp(2rem,5vw,3rem)">Your cart</h1><div id="cart-area" class="two">
+<div class="panel" id="cart"></div>
+<form class="panel" id="checkout" novalidate><h2>Checkout</h2><p class="meta">Subtotal <span id="sub" style="float:right"></span><br>Booking fee <span id="fee" style="float:right"></span></p><p>Total <span class="total" id="tot" style="float:right"></span></p>
+<label for="name">Full name</label><input id="name" name="name" autocomplete="name"><p class="err" id="e-name"></p>
+<label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><p class="err" id="e-email"></p>
+<label for="card">Card number (demo)</label><input id="card" name="card" inputmode="numeric" placeholder="1234 5678 9012 3456"><p class="err" id="e-card"></p>
+<button class="btn dark" id="pay" style="width:100%;margin-top:14px">Confirm order</button></form></div></div></section>
+</main>
+<footer><div class="wrap">© 2027 Doorlist. Student project, no real tickets are sold. <a href="contact.html">Contact us</a></div></footer>
+<script src="script.js"></script></body></html>
